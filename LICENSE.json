@@ -1,7 +1,7 @@
 {
   "id": "AS45-B4FA0F3EFE56A3AF347F",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Руководитель дирекции",
   "agent": "avto-executive-deputy",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "1a47812fd40e3ad03942e389ccb693880bf530024ec52873ee908af13e6a52f0"
+  "licensee": "public",
+  "terms_sha256": "3394aa928399f518662bcfe51d1ab68d331d7be32c62ec3efb05cda9a948314c",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
